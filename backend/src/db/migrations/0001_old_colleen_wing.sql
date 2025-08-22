@@ -1,0 +1,1 @@
+ALTER TABLE "stores" RENAME COLUMN "email" TO "description";
